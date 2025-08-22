@@ -3,7 +3,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.get('/', (req, res) => {
-  res.send('Hola Mundo desde DevOps CI/CD 🚀');
+  res.send('Hola Mundo con CI/CD actualizado ✨');
 });
 
 if (require.main === module) {
